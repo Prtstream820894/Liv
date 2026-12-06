@@ -1,45 +1,45 @@
-#EXTM3U x-tvg-url="" refresh-time="2026-12-05 23:52:39 UTC"
+#EXTM3U x-tvg-url="" refresh-time="2026-12-06 06:07:14 UTC"
 #EXTINF:-1 tvg-id="sony-hd" tvg-name="SET HD" group-title="Entertainment" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SET-LOGO-HD.png" tvg-language="Hindi",SET HD
-https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=st=1796514737~exp=1796515037~acl=*~id=65873661-6de4-4800-aaeb-111ed524e1d1~hmac=007dce7670e2d712983f3cf6695ec896859fd804909f857675d6864058a553c8
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=st=1796537209~exp=1796537509~acl=*~id=f0de190f-3723-439d-9f23-8d1a44fcde3c~hmac=2c4e4af7307e3dbfb7758dea5c1aec71e97e1c0b4ae9bf9f1af0bcca997f1fbd
 #EXTINF:-1 tvg-id="sony-sab-hd" tvg-name="Sony SAB HD" group-title="Entertainment" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20SAB%20HD_WHITE.png" tvg-language="Hindi",Sony SAB HD
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=st=1796514738~exp=1796515038~acl=*~id=3840ee6e-f5af-41c2-9a6a-23625ba3e6ee~hmac=579fe2e38dae79467cbef5f8496a6527ad11a2e169b845f4420fcf26dd154839
+https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=st=1796537211~exp=1796537511~acl=*~id=3256192e-00e4-438a-abc3-c848d825627a~hmac=d680c7de7b3a101bfca37b1c447e351a5d964a2c8d9233532dd3b9dd60ef6dcb
 #EXTINF:-1 tvg-id="sony-marathi" tvg-name="Sony Marathi" group-title="Entertainment" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_MARATHI.png" tvg-language="Marathi",Sony Marathi
-https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=st=1796514740~exp=1796515040~acl=*~id=76ec3d44-d601-42bc-8dce-87535876fe75~hmac=50a59598a7d43e1607d4cbc4d28bdbe48f19657f543b1dc4db416972b834d0b0
+https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=st=1796537212~exp=1796537512~acl=*~id=02410982-c8f0-4708-b4c8-b689a6a5dc92~hmac=4143b6453f3b19e183b0c25cdbd70be76db156d47c7e321a8a83d2be54de36bd
 #EXTINF:-1 tvg-id="sony-pal" tvg-name="Sony Pal" group-title="Entertainment" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20PAL.png" tvg-language="Hindi",Sony Pal
-https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=st=1796514741~exp=1796515041~acl=*~id=6aff583d-2e75-43e4-ac6c-b793cc92babe~hmac=27bcc544d874ca4572249b2b4329ff7f0c9670349a19f1b0462487db3928d389
+https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=st=1796537214~exp=1796537514~acl=*~id=81d3e535-b090-4493-a65a-2da3af5dbe51~hmac=ff185aec90023cb1a45d88ff240c1ae50e8edf2776adaf83d2779f0148895969
 #EXTINF:-1 tvg-id="sony-aath" tvg-name="Sony Aath" group-title="Entertainment" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20AATH.png" tvg-language="Bengali",Sony Aath
-https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=st=1796514742~exp=1796515042~acl=*~id=12b21a08-e821-4d19-973c-ab3d519dcae7~hmac=97c3e5b867ed41283ff71de55eb6548b6cb035f5e2cca2f131b9d8955e57c36c
+https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=st=1796537214~exp=1796537514~acl=*~id=a7603b13-edcf-439d-8747-5483ffa4c7d7~hmac=62e7dc98bf3128305749846ea05c15c15bcdc51bb3058b1de5e8a67d187b9da9
 #EXTINF:-1 tvg-id="sony-yay" tvg-name="Sony Yay" group-title="Kids" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20YAY.png" tvg-language="Hindi",Sony Yay
-https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=st=1796514743~exp=1796515043~acl=*~id=692b4241-83dd-4771-805c-7e0cdde38823~hmac=f8305808524f2c396ae668e4a5a22978be7f63b8bf1247d3bbf56d9082c8a100
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=st=1796537216~exp=1796537516~acl=*~id=2ebd1fa4-c050-47b4-af43-8a1e4084483b~hmac=9f74e3d9512a9544b665b9bcb87ccc198bc2496824c8aed31a08b150a643e11c
 #EXTINF:-1 tvg-id="sony-max-hd" tvg-name="Sony MAX HD" group-title="Movies" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_MAX-HD_WHITE.png" tvg-language="Hindi",Sony MAX HD
-https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=st=1796514744~exp=1796515044~acl=*~id=b27cdb7a-cfa3-481d-b6b1-02b6b70f89c9~hmac=c2bca828da3960dee671c413b0a0fbc2265767d80ab7367a9716e8e11f2ce36c
+https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=st=1796537217~exp=1796537517~acl=*~id=100ca0fd-1d53-4a51-949a-1b393b6404c3~hmac=379ad637830beeebb78ebe0e7a0f1a4992a24ee1a8f8bb0abcf57b0cb8121148
 #EXTINF:-1 tvg-id="sony-max" tvg-name="Sony MAX" group-title="Movies" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_MAX.png" tvg-language="Hindi",Sony MAX
-https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=st=1796514745~exp=1796515045~acl=*~id=4d3ff4ab-6f89-48df-869f-43a763ccbf4e~hmac=23ea0b26fe76104783c13752149feb96529c3c91040f2eebeae23ecc779bc3c8
+https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=st=1796537218~exp=1796537518~acl=*~id=7e795abc-90ce-43f2-9104-3028321193d9~hmac=5277610ef5d70ed7be69bcf72d3467fc9ac28336a8eca07a7731591ea88297af
 #EXTINF:-1 tvg-id="sony-max-2" tvg-name="Sony MAX 2" group-title="Movies" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_MAX2.png" tvg-language="Hindi",Sony MAX 2
-https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=st=1796514746~exp=1796515046~acl=*~id=d7571db6-3196-4838-9b79-5d56e87dc310~hmac=a3c1e568ac5f4505ee015f856f290c75f11d882dd07fb587d9be5658c6e59331
+https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=st=1796537219~exp=1796537519~acl=*~id=e276e7ec-cbf1-43a9-8ef5-2e96a2fda614~hmac=f4b0f7faf69daf92b836083a52959631c44e482bfed5266a482a6a73721f0411
 #EXTINF:-1 tvg-id="sony-wah" tvg-name="Sony WAH" group-title="Movies" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_WAH.png" tvg-language="Hindi",Sony WAH
-https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=st=1796514747~exp=1796515047~acl=*~id=09469549-dce5-4502-9b09-df01904a3dea~hmac=29f6e68641b16bd7de4bf166010269e7053c7aa830e642e404de73fa1212144b
+https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=st=1796537221~exp=1796537521~acl=*~id=afd8f443-b2cd-4d1a-bd11-c150c64c6340~hmac=b75bd5fd3b90985f6fb64343ab5c4a39c031d41828486e558db3e6c3b730c279
 #EXTINF:-1 tvg-id="sony-pix-hd" tvg-name="Sony PIX HD" group-title="Movies" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/PIX%20HD_WHITE.png" tvg-language="English",Sony PIX HD
-https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=st=1796514748~exp=1796515048~acl=*~id=6efce6f6-05ae-448f-9259-07288baa356a~hmac=df2202db75dacd57fe75a42234bf37855ad905b62630b1fd1687b16cf195b243
+https://sliv.tgaadi.workers.dev/pixhd.m3u8
 #EXTINF:-1 tvg-id="sony-bbc-earth-hd" tvg-name="Sony BBC Earth HD" group-title="Infotainment" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SBBCE_LOGO_NEW_PNG.png" tvg-language="English",Sony BBC Earth HD
-https://sliv.tgaadi.workers.dev/sonybbcearthhd.m3u8
+https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?hdnea=st=1796537223~exp=1796537523~acl=*~id=bfdf0ed3-afbc-4c7c-b779-e20013104e52~hmac=9f33a44ade61677dc9d5b13db57d645f8a25cdb5bc59a47d82e7e62b0c561719
 #EXTINF:-1 tvg-id="sony-ten-1" tvg-name="Sony Sports Ten 1" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen1_SD_Logo_CLR.png" tvg-language="English",Sony Sports Ten 1
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=st=1796514750~exp=1796515050~acl=*~id=598dec5e-da05-4f55-810d-d4cd06dbe971~hmac=f2b70f079986f1e698a17f81b10242156b26b6ee95beb7b8c79208d141152462
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=st=1796537224~exp=1796537524~acl=*~id=439360d1-d784-4f65-875f-99948ef883c3~hmac=7c2796281d91884c3931bfd475f1e57d79c5ebb3e06cd47c54cc209c4b7fe768
 #EXTINF:-1 tvg-id="sony-ten-2" tvg-name="Sony Sports Ten 2" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen2_SD_Logo_CLR.png" tvg-language="English",Sony Sports Ten 2
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=st=1796514751~exp=1796515051~acl=*~id=3667d3c9-bcd1-466e-9d7a-35da7d442c20~hmac=a2911429938772240e68309d485ee90120bd7f3a3b2fd779ceceb8643dc940f3
+https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=st=1796537225~exp=1796537525~acl=*~id=ce7d5753-eda2-4eb7-896a-39c4f2ecbdb6~hmac=2c4d49dc2118aada8548cfdd166c271645707330b76f5c75b099fae74db284e3
 #EXTINF:-1 tvg-id="sony-ten-3" tvg-name="Sony Sports Ten 3" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi.png" tvg-language="Hindi",Sony Sports Ten 3
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=st=1796514752~exp=1796515052~acl=*~id=d8702572-82db-4ee6-8ad9-58c9d108575f~hmac=e487bb20091f9dbbd74fbbbc531fef4b7835ce5d4bccfe155e7662cb5efacb4e
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=st=1796537226~exp=1796537526~acl=*~id=5ccd4c98-7080-41f2-bd42-a8cc6b82621f~hmac=0a099bdd6584d8741c0cd1230292cc7b1785656733db88db06ec4f6ea81b5cb8
 #EXTINF:-1 tvg-id="sony-ten-4" tvg-name="Sony Sports Ten 4" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Tamil.png" tvg-language="Hindi",Sony Sports Ten 4
-https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=st=1796514753~exp=1796515053~acl=*~id=6dac4729-6b9c-4885-9ec2-760b7a80f8ca~hmac=422af0810029590c040240ae7266242e75ac37025328c3edc74f68204ef0ce45
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=st=1796537227~exp=1796537527~acl=*~id=060d1013-98ca-46d2-a3b3-12f32cae14f3~hmac=1df0d7aa64cef1b81e3b52e8f3c40c54df143fcc9387ebab18056ffe41d4c04d
 #EXTINF:-1 tvg-id="sony-ten-5" tvg-name="Sony Sports Ten 5" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_SD_Logo_CLR.png" tvg-language="English",Sony Sports Ten 5
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=st=1796514754~exp=1796515054~acl=*~id=15ff7cfe-ee35-4785-8457-f87a911050c8~hmac=92a110ac53b45f173cd537d30bbfadfdb731e3280151da0d2046bf908fe6ec49
+https://sliv.tgaadi.workers.dev/sonysixsd.m3u8
 #EXTINF:-1 tvg-id="sony-ten-1-hd" tvg-name="Sony Sports Ten 1HD" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen1_HD_Logo_CLR.png" tvg-language="English",Sony Sports Ten 1HD
-https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=st=1796514755~exp=1796515055~acl=*~id=8286619a-9c45-49ae-9c2d-d709a75d1db3~hmac=8d9dbcb7ceb7d40b953e3c9dbf745a2df16c73ee244a0425bb3056c54954e795
+https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=st=1796537229~exp=1796537529~acl=*~id=b4af85e7-caa3-4e99-9559-2e15327c9089~hmac=a12e77a6a3758fb27de8112de65b358e67022cff79c19e11d455fe7a83cbbbf1
 #EXTINF:-1 tvg-id="sony-ten-2-hd" tvg-name="Sony Sports Ten 2 HD" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen2_HD_Logo_CLR.png" tvg-language="English",Sony Sports Ten 2 HD
-https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=st=1796514756~exp=1796515056~acl=*~id=cb9853c9-6af7-466d-af52-6e7eb5cbf456~hmac=59b5b27737b96ea8190a94c2c3dc8796350fbcb65fa9f636902081feb16e5a31
+https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=st=1796537231~exp=1796537531~acl=*~id=70f68602-555e-4946-8344-b960cf8173db~hmac=4b870bf0dd5804cd4e5173ce1b91df5549b3d5733d42024eb8d52c6b17d3b1b1
 #EXTINF:-1 tvg-id="sony-ten-3-hd" tvg-name="Sony Sports Ten 3 HD" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png" tvg-language="Hindi",Sony Sports Ten 3 HD
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=st=1796514757~exp=1796515057~acl=*~id=2c3115e9-5bb3-4844-b71b-eea6a9e21f8b~hmac=9b7dc274f79376bc1e6cdf904700ba154d4fe072a9c4841223fd6033e1c9c708
+https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=st=1796537232~exp=1796537532~acl=*~id=c9feaa22-8864-4a57-b519-612ff13acf18~hmac=d4ca12d410e09ae918de97629f501d2ab420bd951247ef010af0d8a779a8d914
 #EXTINF:-1 tvg-id="sony-ten-4-hd" tvg-name="Sony Sports Ten 4 HD" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png" tvg-language="Hindi",Sony Sports Ten 4 HD
-https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=st=1796514758~exp=1796515058~acl=*~id=bd7eb717-ad20-49b5-8b74-fa959f693be3~hmac=6612b2d9dc12d33c721410a3ca528872a8021c5a188b9579e3ec38c734b540c2
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=st=1796537233~exp=1796537533~acl=*~id=48d5a18e-e6f7-4f5d-8f9f-5aaa053c1fc1~hmac=d5f321a80d0dbe40966ede57d4fa5a856b7aabb991b661450b6840e206c503fe
 #EXTINF:-1 tvg-id="sony-ten-5-hd" tvg-name="Sony Sports Ten 5 HD" group-title="Sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_HD_Logo_CLR.png" tvg-language="English",Sony Sports Ten 5 HD
-https://dishmt.slivcdn.com/hls/live/2020593/SONYSIXHD/master.m3u8?hdnea=st=1796514759~exp=1796515059~acl=*~id=2f282431-2d80-4187-b9bc-189a086f16e9~hmac=f5007e38f3cb16d2e11286cfde382493c18c9a47e8d61500f89206be116f7821
+https://dishmt.slivcdn.com/hls/live/2020593/SONYSIXHD/master.m3u8?hdnea=st=1796537234~exp=1796537534~acl=*~id=027e7c1e-320a-4c8b-9e8d-3246b0197ac6~hmac=39d476bf44965c52d4a9b9cea98b17f6141d11d15792c44a17696a85adecb53a
